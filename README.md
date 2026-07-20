@@ -1,0 +1,2 @@
+# OmniAi
+Mi inteligencia artificial 
